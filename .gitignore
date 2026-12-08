@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+# Original assignment files: train.csv is 75 MB, keep data out of git.
+task/
+# Task 2: local link to the data folder and the trained model (rebuilt by train.py).
+task2_regression/data
+*.joblib
+.DS_Store
+.ipynb_checkpoints/

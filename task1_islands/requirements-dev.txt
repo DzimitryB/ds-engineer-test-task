@@ -1,0 +1,6 @@
+# Test and lint tooling only - islands.py itself uses the standard library.
+pytest==9.2.0
+hypothesis==6.170.32
+numpy==2.5.5
+scipy==1.18.1
+ruff==0.17.6

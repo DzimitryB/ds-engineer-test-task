@@ -1,0 +1,16 @@
+[project]
+name = "islands"
+version = "1.0.0"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "islands.py"]
+pythonpath = ["."]
+addopts = "--doctest-modules --ignore=benchmark.py"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
